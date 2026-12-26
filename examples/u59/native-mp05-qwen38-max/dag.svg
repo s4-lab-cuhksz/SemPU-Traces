@@ -1,0 +1,345 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="978" viewBox="0 0 1600 978" role="img"><title>MP05 · 跨应用候选并集与相处时长排名 · 原生 SemPU · Qwen3.8-Max</title><desc>三个领域分别提取证据，第二波并行实现排名和运行入口。入口先完成，等排名交付后再做联合验证。</desc>
+<rect x="0.000" y="0.000" width="1600.000" height="978.000" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="0.000" y="0.000" width="13.000" height="978.000" rx="0" fill="#132F45" stroke="none" stroke-width="1"/>
+<rect x="55.000" y="28.000" width="100.000" height="37.000" rx="7" fill="#132F45" stroke="none" stroke-width="1"/>
+<text x="105.00" y="54.00" font-family="Segoe UI, Arial, sans-serif" font-size="23.00" fill="#FFFFFF" font-weight="700" text-anchor="middle" xml:space="preserve">MP05</text>
+<text x="173.00" y="54.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22.00" fill="#00776F" font-weight="700" text-anchor="start" xml:space="preserve">原生 SemPU   /   Qwen3.8-Max</text>
+<text x="55.00" y="119.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="40.00" fill="#132F45" font-weight="700" text-anchor="start" xml:space="preserve">跨应用候选并集与相处时长排名</text>
+<text x="974.00" y="58.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18.00" fill="#516C7C" font-weight="400" text-anchor="middle" xml:space="preserve">API 通过</text>
+<text x="974.00" y="109.00" font-family="Segoe UI, Arial, sans-serif" font-size="33.00" fill="#132F45" font-weight="700" text-anchor="middle" xml:space="preserve">21/21</text>
+<text x="1119.00" y="58.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18.00" fill="#516C7C" font-weight="400" text-anchor="middle" xml:space="preserve">验证项通过</text>
+<text x="1119.00" y="109.00" font-family="Segoe UI, Arial, sans-serif" font-size="33.00" fill="#132F45" font-weight="700" text-anchor="middle" xml:space="preserve">32/32</text>
+<text x="1282.00" y="58.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18.00" fill="#516C7C" font-weight="400" text-anchor="middle" xml:space="preserve">波次 / Item</text>
+<text x="1282.00" y="109.00" font-family="Segoe UI, Arial, sans-serif" font-size="33.00" fill="#132F45" font-weight="700" text-anchor="middle" xml:space="preserve">2 / 5</text>
+<text x="1455.00" y="58.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18.00" fill="#516C7C" font-weight="400" text-anchor="middle" xml:space="preserve">请求重叠</text>
+<text x="1455.00" y="109.00" font-family="Segoe UI, Arial, sans-serif" font-size="33.00" fill="#00776F" font-weight="700" text-anchor="middle" xml:space="preserve">109.4 s</text>
+<line x1="55.00" x2="1548.00" y1="145.00" y2="145.00" stroke="#DFE8ED" stroke-width="2"/>
+<g><title>Wave 1 · 分域提取  |  63 requests</title>
+<rect x="80.000" y="163.000" width="691.500" height="78.000" rx="10" fill="#F1F6F9" stroke="none" stroke-width="1"/>
+<rect x="94.000" y="177.000" width="52.000" height="49.000" rx="8" fill="#132F45" stroke="none" stroke-width="1"/>
+<text x="120.00" y="209.00" font-family="Segoe UI, Arial, sans-serif" font-size="21.00" fill="#FFFFFF" font-weight="700" text-anchor="middle" xml:space="preserve">W1</text>
+<text x="163.00" y="194.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23.00" fill="#132F45" font-weight="700" text-anchor="start" xml:space="preserve">分域提取</text>
+<text x="163.00" y="222.00" font-family="Segoe UI, Arial, sans-serif" font-size="19.00" fill="#405F74" font-weight="400" text-anchor="start" xml:space="preserve">20.1 – 126.7 s</text>
+<line x1="94.00" x2="94.00" y1="317.00" y2="585.00" stroke="#476476" stroke-width="2"/>
+<line x1="757.50" x2="757.50" y1="317.00" y2="585.00" stroke="#476476" stroke-width="2"/>
+<line x1="94.00" x2="134.00" y1="317.00" y2="317.00" stroke="#476476" stroke-width="2.1"/>
+<path d="M 138.0 317.0 l -9 -5 v 10 Z" fill="#476476"/>
+<line x1="713.50" x2="753.50" y1="317.00" y2="317.00" stroke="#476476" stroke-width="2.1"/>
+<path d="M 757.5 317.0 l -9 -5 v 10 Z" fill="#476476"/>
+<g><title>实现 · 提取群组联系人  |  groups  /  group_candidates  |  20.14–126.74 s  |  23 requests</title>
+<rect x="138.000" y="260.000" width="575.500" height="114.000" rx="10" fill="#EDFAF6" stroke="#87C9BE" stroke-width="1.55"/>
+<rect x="152.000" y="272.000" width="46.000" height="25.000" rx="5" fill="#006E69" stroke="none" stroke-width="1"/>
+<text x="175.00" y="290.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15.00" fill="#FFFFFF" font-weight="700" text-anchor="middle" xml:space="preserve">实现</text>
+<text x="210.00" y="291.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22.00" fill="#132F45" font-weight="700" text-anchor="start" xml:space="preserve">提取群组联系人</text>
+<text x="153.00" y="327.00" font-family="Segoe UI, Arial, sans-serif" font-size="18.00" fill="#405F74" font-weight="400" text-anchor="start" xml:space="preserve">groups  /  group_candidates</text>
+<rect x="153.000" y="351.000" width="545.500" height="9.000" rx="4" fill="#DDE5EA" stroke="none" stroke-width="1"/>
+<rect x="153.000" y="351.000" width="545.482" height="9.000" rx="2" fill="#87C9BE" stroke="none" stroke-width="1"/>
+<rect x="153.025" y="351.000" width="7.843" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="161.026" y="351.000" width="6.096" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="167.266" y="351.000" width="6.485" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="173.825" y="351.000" width="6.483" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="180.390" y="351.000" width="6.912" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="187.393" y="351.000" width="6.916" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="194.388" y="351.000" width="6.910" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="201.378" y="351.000" width="6.602" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="208.054" y="351.000" width="24.501" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="232.632" y="351.000" width="54.987" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="287.698" y="351.000" width="29.593" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="317.368" y="351.000" width="26.618" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="344.065" y="351.000" width="7.679" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="353.217" y="351.000" width="66.309" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="419.605" y="351.000" width="7.889" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="427.570" y="351.000" width="20.957" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="448.602" y="351.000" width="14.516" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="464.537" y="351.000" width="8.567" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="474.161" y="351.000" width="79.539" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="553.773" y="351.000" width="64.065" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="619.323" y="351.000" width="57.746" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="679.009" y="351.000" width="9.570" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="689.999" y="351.000" width="8.398" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+</g>
+<line x1="94.00" x2="134.00" y1="451.00" y2="451.00" stroke="#476476" stroke-width="2.1"/>
+<path d="M 138.0 451.0 l -9 -5 v 10 Z" fill="#476476"/>
+<line x1="713.50" x2="737.50" y1="451.00" y2="451.00" stroke="#476476" stroke-width="2.1"/>
+<path d="M 741.5 451.0 l -9 -5 v 10 Z" fill="#476476"/>
+<g><title>实现 · 提取邮件参与者  |  mail  /  mail_candidates  |  20.15–101.56 s  |  21 requests</title>
+<rect x="138.000" y="394.000" width="575.500" height="114.000" rx="10" fill="#EDFAF6" stroke="#87C9BE" stroke-width="1.55"/>
+<rect x="152.000" y="406.000" width="46.000" height="25.000" rx="5" fill="#006E69" stroke="none" stroke-width="1"/>
+<text x="175.00" y="424.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15.00" fill="#FFFFFF" font-weight="700" text-anchor="middle" xml:space="preserve">实现</text>
+<text x="210.00" y="425.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22.00" fill="#132F45" font-weight="700" text-anchor="start" xml:space="preserve">提取邮件参与者</text>
+<text x="153.00" y="461.00" font-family="Segoe UI, Arial, sans-serif" font-size="18.00" fill="#405F74" font-weight="400" text-anchor="start" xml:space="preserve">mail  /  mail_candidates</text>
+<rect x="153.000" y="485.000" width="545.500" height="9.000" rx="4" fill="#DDE5EA" stroke="none" stroke-width="1"/>
+<rect x="153.003" y="485.000" width="416.620" height="9.000" rx="2" fill="#87C9BE" stroke="none" stroke-width="1"/>
+<rect x="153.030" y="485.000" width="8.726" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="161.836" y="485.000" width="7.267" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="169.182" y="485.000" width="7.008" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="176.264" y="485.000" width="7.076" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="183.419" y="485.000" width="12.038" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="195.534" y="485.000" width="6.607" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="202.222" y="485.000" width="6.595" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="208.896" y="485.000" width="8.486" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="217.459" y="485.000" width="7.367" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="224.901" y="485.000" width="6.079" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="231.053" y="485.000" width="26.329" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="257.462" y="485.000" width="54.781" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="312.321" y="485.000" width="28.434" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="340.829" y="485.000" width="26.357" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="367.263" y="485.000" width="8.875" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="377.523" y="485.000" width="7.827" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="386.706" y="485.000" width="7.445" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="395.274" y="485.000" width="71.517" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="466.867" y="485.000" width="49.043" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="517.274" y="485.000" width="41.882" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="561.164" y="485.000" width="8.367" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+</g>
+<line x1="94.00" x2="134.00" y1="585.00" y2="585.00" stroke="#476476" stroke-width="2.1"/>
+<path d="M 138.0 585.0 l -9 -5 v 10 Z" fill="#476476"/>
+<line x1="713.50" x2="753.50" y1="585.00" y2="585.00" stroke="#476476" stroke-width="2.1"/>
+<path d="M 757.5 585.0 l -9 -5 v 10 Z" fill="#476476"/>
+<g><title>实现 · 累计共同日历时长  |  calendar  /  shared_durations  |  20.15–101.29 s  |  19 requests</title>
+<rect x="138.000" y="528.000" width="575.500" height="114.000" rx="10" fill="#EDFAF6" stroke="#87C9BE" stroke-width="1.55"/>
+<rect x="152.000" y="540.000" width="46.000" height="25.000" rx="5" fill="#006E69" stroke="none" stroke-width="1"/>
+<text x="175.00" y="558.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15.00" fill="#FFFFFF" font-weight="700" text-anchor="middle" xml:space="preserve">实现</text>
+<text x="210.00" y="559.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22.00" fill="#132F45" font-weight="700" text-anchor="start" xml:space="preserve">累计共同日历时长</text>
+<text x="153.00" y="595.00" font-family="Segoe UI, Arial, sans-serif" font-size="18.00" fill="#405F74" font-weight="400" text-anchor="start" xml:space="preserve">calendar  /  shared_durations</text>
+<rect x="153.000" y="619.000" width="545.500" height="9.000" rx="4" fill="#DDE5EA" stroke="none" stroke-width="1"/>
+<rect x="153.028" y="619.000" width="415.225" height="9.000" rx="2" fill="#87C9BE" stroke="none" stroke-width="1"/>
+<rect x="153.056" y="619.000" width="7.875" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="161.086" y="619.000" width="5.981" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="167.185" y="619.000" width="6.770" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="174.028" y="619.000" width="9.470" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="183.576" y="619.000" width="6.639" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="190.294" y="619.000" width="7.237" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="197.605" y="619.000" width="7.671" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="205.357" y="619.000" width="6.526" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="211.969" y="619.000" width="21.685" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="233.732" y="619.000" width="75.839" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="309.651" y="619.000" width="25.744" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="335.470" y="619.000" width="25.643" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="361.198" y="619.000" width="8.430" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="371.097" y="619.000" width="8.902" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="381.457" y="619.000" width="7.723" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="390.377" y="619.000" width="69.612" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="460.073" y="619.000" width="61.093" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="522.555" y="619.000" width="34.114" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="558.635" y="619.000" width="9.528" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+</g>
+<rect x="78.000" y="435.000" width="32.000" height="32.000" rx="16" fill="#132F45" stroke="none" stroke-width="1"/>
+<text x="94.00" y="457.20" font-family="Segoe UI, Arial, sans-serif" font-size="18.00" fill="#FFFFFF" font-weight="700" text-anchor="middle" xml:space="preserve">F</text>
+<rect x="741.500" y="435.000" width="32.000" height="32.000" rx="16" fill="#132F45" stroke="none" stroke-width="1"/>
+<text x="757.50" y="457.20" font-family="Segoe UI, Arial, sans-serif" font-size="18.00" fill="#FFFFFF" font-weight="700" text-anchor="middle" xml:space="preserve">J</text>
+<text x="46.00" y="434.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16.00" fill="#405F74" font-weight="700" text-anchor="middle" xml:space="preserve">开始</text>
+<rect x="39.000" y="446.000" width="10.000" height="10.000" rx="5" fill="#00776F" stroke="none" stroke-width="1"/>
+<line x1="49.00" x2="73.00" y1="451.00" y2="451.00" stroke="#476476" stroke-width="2.1"/>
+<path d="M 77.0 451 l -9 -5 v 10 Z" fill="#476476"/>
+<line x1="773.50" x2="821.50" y1="451.00" y2="451.00" stroke="#476476" stroke-width="2.1"/>
+<path d="M 825.5 451 l -9 -5 v 10 Z" fill="#476476"/>
+<text x="800.00" y="436.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15.00" fill="#405F74" font-weight="400" text-anchor="middle" xml:space="preserve">主线</text>
+<text x="425.75" y="685.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18.00" fill="#00776F" font-weight="700" text-anchor="middle" xml:space="preserve">峰值 3   ·   重叠 81.4 s   ·   63 次请求</text>
+<text x="425.75" y="718.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17.30" fill="#405F74" font-weight="400" text-anchor="middle" xml:space="preserve">Join 后，主线核对产物与下一波契约</text>
+</g>
+<g><title>Wave 2 · 排名与执行入口  |  13 requests</title>
+<rect x="828.500" y="163.000" width="691.500" height="78.000" rx="10" fill="#F1F6F9" stroke="none" stroke-width="1"/>
+<rect x="842.500" y="177.000" width="52.000" height="49.000" rx="8" fill="#132F45" stroke="none" stroke-width="1"/>
+<text x="868.50" y="209.00" font-family="Segoe UI, Arial, sans-serif" font-size="21.00" fill="#FFFFFF" font-weight="700" text-anchor="middle" xml:space="preserve">W2</text>
+<text x="911.50" y="194.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="23.00" fill="#132F45" font-weight="700" text-anchor="start" xml:space="preserve">排名与执行入口</text>
+<text x="911.50" y="222.00" font-family="Segoe UI, Arial, sans-serif" font-size="19.00" fill="#405F74" font-weight="400" text-anchor="start" xml:space="preserve">238.8 – 311.8 s</text>
+<line x1="842.50" x2="842.50" y1="366.00" y2="536.00" stroke="#476476" stroke-width="2"/>
+<line x1="1506.00" x2="1506.00" y1="366.00" y2="536.00" stroke="#476476" stroke-width="2"/>
+<line x1="842.50" x2="882.50" y1="366.00" y2="366.00" stroke="#476476" stroke-width="2.1"/>
+<path d="M 886.5 366.0 l -9 -5 v 10 Z" fill="#476476"/>
+<line x1="1462.00" x2="1502.00" y1="366.00" y2="366.00" stroke="#476476" stroke-width="2.1"/>
+<path d="M 1506.0 366.0 l -9 -5 v 10 Z" fill="#476476"/>
+<g><title>实现 · 合并候选并按时长排名  |  views/ranking  /  contact_rank  |  238.82–311.83 s  |  7 requests</title>
+<rect x="886.500" y="303.000" width="575.500" height="126.000" rx="10" fill="#EDFAF6" stroke="#87C9BE" stroke-width="1.55"/>
+<rect x="900.500" y="315.000" width="46.000" height="25.000" rx="5" fill="#006E69" stroke="none" stroke-width="1"/>
+<text x="923.50" y="333.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15.00" fill="#FFFFFF" font-weight="700" text-anchor="middle" xml:space="preserve">实现</text>
+<text x="958.50" y="334.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22.00" fill="#132F45" font-weight="700" text-anchor="start" xml:space="preserve">合并候选并按时长排名</text>
+<text x="901.50" y="376.00" font-family="Segoe UI, Arial, sans-serif" font-size="18.00" fill="#405F74" font-weight="400" text-anchor="start" xml:space="preserve">views/ranking  /  contact_rank</text>
+<rect x="901.500" y="406.000" width="545.500" height="9.000" rx="4" fill="#DDE5EA" stroke="none" stroke-width="1"/>
+<rect x="901.500" y="406.000" width="545.475" height="9.000" rx="2" fill="#87C9BE" stroke="none" stroke-width="1"/>
+<rect x="901.679" y="406.000" width="42.719" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="944.530" y="406.000" width="110.171" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="1054.836" y="406.000" width="42.522" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="1097.497" y="406.000" width="46.281" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="1143.957" y="406.000" width="150.885" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="1297.225" y="406.000" width="123.306" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="1423.245" y="406.000" width="23.594" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+</g>
+<line x1="842.50" x2="882.50" y1="536.00" y2="536.00" stroke="#476476" stroke-width="2.1"/>
+<path d="M 886.5 536.0 l -9 -5 v 10 Z" fill="#476476"/>
+<line x1="1462.00" x2="1502.00" y1="536.00" y2="536.00" stroke="#476476" stroke-width="2.1"/>
+<path d="M 1506.0 536.0 l -9 -5 v 10 Z" fill="#476476"/>
+<g><title>实现 · 编排组件运行顺序  |  run_all.py  /  core_manifest  |  238.84–268.55 s  |  6 requests</title>
+<rect x="886.500" y="473.000" width="575.500" height="126.000" rx="10" fill="#EDFAF6" stroke="#87C9BE" stroke-width="1.55"/>
+<rect x="900.500" y="485.000" width="46.000" height="25.000" rx="5" fill="#006E69" stroke="none" stroke-width="1"/>
+<text x="923.50" y="503.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15.00" fill="#FFFFFF" font-weight="700" text-anchor="middle" xml:space="preserve">实现</text>
+<text x="958.50" y="504.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22.00" fill="#132F45" font-weight="700" text-anchor="start" xml:space="preserve">编排组件运行顺序</text>
+<text x="901.50" y="546.00" font-family="Segoe UI, Arial, sans-serif" font-size="18.00" fill="#405F74" font-weight="400" text-anchor="start" xml:space="preserve">run_all.py  /  core_manifest</text>
+<rect x="901.500" y="576.000" width="545.500" height="9.000" rx="4" fill="#DDE5EA" stroke="none" stroke-width="1"/>
+<rect x="901.677" y="576.000" width="221.978" height="9.000" rx="2" fill="#87C9BE" stroke="none" stroke-width="1"/>
+<rect x="901.693" y="576.000" width="67.252" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="969.095" y="576.000" width="48.200" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="1019.002" y="576.000" width="11.790" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="1035.983" y="576.000" width="37.328" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="1076.426" y="576.000" width="15.017" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+<rect x="1093.089" y="576.000" width="30.429" height="9.000" rx="0" fill="#006E69" stroke="none" stroke-width="1"/>
+</g>
+<rect x="826.500" y="435.000" width="32.000" height="32.000" rx="16" fill="#132F45" stroke="none" stroke-width="1"/>
+<text x="842.50" y="457.20" font-family="Segoe UI, Arial, sans-serif" font-size="18.00" fill="#FFFFFF" font-weight="700" text-anchor="middle" xml:space="preserve">F</text>
+<rect x="1490.000" y="435.000" width="32.000" height="32.000" rx="16" fill="#132F45" stroke="none" stroke-width="1"/>
+<text x="1506.00" y="457.20" font-family="Segoe UI, Arial, sans-serif" font-size="18.00" fill="#FFFFFF" font-weight="700" text-anchor="middle" xml:space="preserve">J</text>
+<line x1="1522.00" x2="1551.00" y1="451.00" y2="451.00" stroke="#476476" stroke-width="2.1"/>
+<path d="M 1555 451 l -9 -5 v 10 Z" fill="#476476"/>
+<rect x="1555.000" y="445.000" width="12.000" height="12.000" rx="6" fill="#00776F" stroke="none" stroke-width="1"/>
+<text x="1553.00" y="434.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16.00" fill="#405F74" font-weight="700" text-anchor="middle" xml:space="preserve">完成</text>
+<text x="1174.25" y="685.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18.00" fill="#00776F" font-weight="700" text-anchor="middle" xml:space="preserve">峰值 2   ·   重叠 28.1 s   ·   13 次请求</text>
+<text x="1174.25" y="718.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17.30" fill="#405F74" font-weight="400" text-anchor="middle" xml:space="preserve">Join 后，主线完成集成、公开检查和自检</text>
+</g>
+<line x1="55.00" x2="1548.00" y1="740.00" y2="740.00" stroke="#DFE8ED" stroke-width="2"/>
+<text x="56.00" y="775.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="19.00" fill="#132F45" font-weight="700" text-anchor="start" xml:space="preserve">任务时间轴</text>
+<text x="180.00" y="775.00" font-family="Segoe UI, Arial, sans-serif" font-size="18.00" fill="#516C7C" font-weight="400" text-anchor="start" xml:space="preserve">0 s</text>
+<text x="1546.00" y="775.00" font-family="Segoe UI, Arial, sans-serif" font-size="19.00" fill="#132F45" font-weight="700" text-anchor="end" xml:space="preserve">622.3 s</text>
+<rect x="221.000" y="755.000" width="1210.000" height="25.000" rx="4" fill="#DFE8ED" stroke="none" stroke-width="1"/>
+<rect x="260.167" y="755.000" width="207.252" height="25.000" rx="0" fill="#B7D9D9" stroke="none" stroke-width="1"/>
+<rect x="260.178" y="755.000" width="0.010" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="260.188" y="755.000" width="2.968" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="263.156" y="755.000" width="0.024" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="263.216" y="755.000" width="0.023" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="263.239" y="755.000" width="0.255" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="263.494" y="755.000" width="0.030" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="263.524" y="755.000" width="1.987" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="265.511" y="755.000" width="0.021" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="265.556" y="755.000" width="0.031" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="265.587" y="755.000" width="0.698" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="266.285" y="755.000" width="0.030" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="266.315" y="755.000" width="1.736" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="268.051" y="755.000" width="0.028" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="268.079" y="755.000" width="0.049" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="268.128" y="755.000" width="0.028" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="268.156" y="755.000" width="0.821" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="268.977" y="755.000" width="0.028" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="269.006" y="755.000" width="1.537" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="270.542" y="755.000" width="0.031" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="270.573" y="755.000" width="1.121" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="271.694" y="755.000" width="0.030" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="271.724" y="755.000" width="0.030" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="271.754" y="755.000" width="0.029" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="271.784" y="755.000" width="1.416" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="273.199" y="755.000" width="0.035" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="273.234" y="755.000" width="1.072" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="274.306" y="755.000" width="0.030" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="274.336" y="755.000" width="1.525" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="275.861" y="755.000" width="0.030" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="275.891" y="755.000" width="0.406" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="276.298" y="755.000" width="0.029" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="276.327" y="755.000" width="0.759" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="277.085" y="755.000" width="0.028" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="277.114" y="755.000" width="1.403" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="278.517" y="755.000" width="0.030" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="278.547" y="755.000" width="0.290" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="278.837" y="755.000" width="0.031" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="278.868" y="755.000" width="1.160" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="280.028" y="755.000" width="0.031" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="280.059" y="755.000" width="0.996" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="281.055" y="755.000" width="0.028" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="281.084" y="755.000" width="0.290" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="281.374" y="755.000" width="0.030" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="281.403" y="755.000" width="1.135" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="282.538" y="755.000" width="0.033" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="282.571" y="755.000" width="2.056" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="284.628" y="755.000" width="0.029" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="284.657" y="755.000" width="2.799" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="287.456" y="755.000" width="0.029" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="287.484" y="755.000" width="2.310" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="289.794" y="755.000" width="0.028" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="289.822" y="755.000" width="0.571" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="290.392" y="755.000" width="0.029" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="290.422" y="755.000" width="0.389" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="290.810" y="755.000" width="0.029" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="290.840" y="755.000" width="8.985" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="299.825" y="755.000" width="0.030" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="299.855" y="755.000" width="11.458" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="311.313" y="755.000" width="0.030" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="311.343" y="755.000" width="8.310" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="319.653" y="755.000" width="0.030" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="319.683" y="755.000" width="0.985" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="320.668" y="755.000" width="0.030" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="320.698" y="755.000" width="1.888" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="322.586" y="755.000" width="0.029" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="322.615" y="755.000" width="6.849" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="329.464" y="755.000" width="0.029" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="329.493" y="755.000" width="2.008" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="331.501" y="755.000" width="0.028" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="331.529" y="755.000" width="1.199" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="332.728" y="755.000" width="0.030" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="332.758" y="755.000" width="2.918" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="335.676" y="755.000" width="0.560" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="336.236" y="755.000" width="3.000" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="339.235" y="755.000" width="0.033" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="339.268" y="755.000" width="2.275" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="341.543" y="755.000" width="0.030" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="341.572" y="755.000" width="0.898" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="342.471" y="755.000" width="0.558" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="343.028" y="755.000" width="1.915" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="344.944" y="755.000" width="0.526" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="345.470" y="755.000" width="0.940" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="346.410" y="755.000" width="0.554" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="346.965" y="755.000" width="1.479" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="348.444" y="755.000" width="0.515" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="348.959" y="755.000" width="0.940" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="349.899" y="755.000" width="0.455" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="350.354" y="755.000" width="1.434" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="351.788" y="755.000" width="0.427" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="352.214" y="755.000" width="9.214" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="361.428" y="755.000" width="0.030" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="361.458" y="755.000" width="2.997" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="364.456" y="755.000" width="0.029" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="364.485" y="755.000" width="7.962" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="372.447" y="755.000" width="0.029" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="372.475" y="755.000" width="4.326" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="376.801" y="755.000" width="0.032" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="376.834" y="755.000" width="1.157" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="377.990" y="755.000" width="0.539" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="378.529" y="755.000" width="0.857" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="379.386" y="755.000" width="0.029" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="379.415" y="755.000" width="2.370" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="381.784" y="755.000" width="0.402" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="382.186" y="755.000" width="15.862" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="398.048" y="755.000" width="0.518" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="398.566" y="755.000" width="1.479" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="400.045" y="755.000" width="0.528" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="400.572" y="755.000" width="11.833" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="412.405" y="755.000" width="0.028" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="412.433" y="755.000" width="1.100" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="413.533" y="755.000" width="0.747" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="414.280" y="755.000" width="0.198" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="414.478" y="755.000" width="0.763" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="415.241" y="755.000" width="2.660" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="417.900" y="755.000" width="0.519" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<text x="363.79" y="803.00" font-family="Segoe UI, Arial, sans-serif" font-size="16.00" fill="#132F45" font-weight="700" text-anchor="middle" xml:space="preserve">W1</text>
+<rect x="685.329" y="755.000" width="141.965" height="25.000" rx="0" fill="#B7D9D9" stroke="none" stroke-width="1"/>
+<rect x="685.379" y="755.000" width="11.114" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="696.527" y="755.000" width="6.354" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="702.920" y="755.000" width="12.544" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="715.908" y="755.000" width="3.068" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="720.327" y="755.000" width="4.871" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="725.234" y="755.000" width="4.808" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="730.853" y="755.000" width="3.908" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="735.189" y="755.000" width="1.111" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<rect x="736.336" y="755.000" width="6.772" height="25.000" rx="0" fill="#0A706D" stroke="none" stroke-width="1"/>
+<text x="756.31" y="803.00" font-family="Segoe UI, Arial, sans-serif" font-size="16.00" fill="#132F45" font-weight="700" text-anchor="middle" xml:space="preserve">W2</text>
+<text x="56.00" y="836.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17.00" fill="#405F74" font-weight="700" text-anchor="start" xml:space="preserve">F  分发     J  汇合</text>
+<text x="260.00" y="836.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17.00" fill="#405F74" font-weight="400" text-anchor="start" xml:space="preserve">卡片细条按波内时间绘制，深色为模型请求</text>
+<rect x="781.000" y="821.000" width="24.000" height="16.000" rx="3" fill="#DFE8ED" stroke="none" stroke-width="1"/>
+<text x="815.00" y="836.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17.00" fill="#405F74" font-weight="400" text-anchor="start" xml:space="preserve">波次外</text>
+<rect x="930.000" y="821.000" width="24.000" height="16.000" rx="3" fill="#B7D9D9" stroke="none" stroke-width="1"/>
+<text x="964.00" y="836.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17.00" fill="#405F74" font-weight="400" text-anchor="start" xml:space="preserve">波次内</text>
+<rect x="1080.000" y="821.000" width="24.000" height="16.000" rx="3" fill="#0A706D" stroke="none" stroke-width="1"/>
+<text x="1114.00" y="836.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17.00" fill="#405F74" font-weight="400" text-anchor="start" xml:space="preserve">至少两个不同 item 的请求同时在途</text>
+<rect x="55.000" y="861.000" width="1493.000" height="62.000" rx="8" fill="#ECF6F5" stroke="none" stroke-width="1"/>
+<rect x="55.000" y="861.000" width="6.000" height="62.000" rx="3" fill="#00776F" stroke="none" stroke-width="1"/>
+<text x="78.00" y="900.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22.00" fill="#132F45" font-weight="700" text-anchor="start" xml:space="preserve">三个领域分别提取证据，第二波并行实现排名和运行入口。入口先完成，等排名交付后再做联合验证。</text>
+<text x="56.00" y="955.00" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16.00" fill="#516C7C" font-weight="400" text-anchor="start" xml:space="preserve">时间从根任务开始计至根任务完成。箭头表示实际调度顺序，重叠时长按区间并集计算。</text>
+<text x="1546.00" y="955.00" font-family="Segoe UI, Arial, sans-serif" font-size="16.00" fill="#516C7C" font-weight="700" text-anchor="end" xml:space="preserve">SemPU    /    U59     ·     01  /  07</text>
+</svg>

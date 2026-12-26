@@ -1,0 +1,3 @@
+﻿arm,task,route,model,thinking,plugin,started_utc,public_pass,api_passed,api_total,api_pct,strict_pass,verifiers_passed,verifiers_total,reward,reward_max,e2e_s,requests,known,input_tokens,output_tokens,hit_tokens,miss_tokens,kv_pct,known_cost_cny,waves,items,joins,overlap_s,published,unchanged
+A-off,C031,deepseek-account/deepseek-v4-pro/off,deepseek-v4-pro,off,disabled,2026-12-23T07:41:56.081Z,1,7,9,77.7778,0,11,13,0.846154,2,920.847,85,85,3429683,43215,3390848,38835,98.868,1.2667872,0,0,0,0,0,0
+B-on,C031,ofox/deepseek-v4-pro/off,deepseek-v4-pro,off,0.2.9,2026-12-23T08:43:57.002Z,1,9,9,100.0,1,13,13,2.000000,2,656.099,61,61,1748343,50612,1633280,115063,93.4187,1.4460375,2,5,2,31.046,5,3

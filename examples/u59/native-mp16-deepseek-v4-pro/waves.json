@@ -1,0 +1,118 @@
+{
+  "task": "MP16",
+  "runtime": "Native SemPU",
+  "model": "DeepSeek V4 Pro",
+  "grading": {
+    "strict": true,
+    "public": true,
+    "api": 21,
+    "api_total": 21,
+    "passed": 32,
+    "total": 32
+  },
+  "root_file": "trace.jsonl.gz",
+  "root_complete_line": 3416,
+  "root_elapsed_s": 415.33589,
+  "excluded_wait_s": 720.5490288734436,
+  "overlap_s": 87.581,
+  "peak_concurrent_items": 3,
+  "waves": [
+    {
+      "wave": 1,
+      "tool": "spawn_subtasks",
+      "start_s": 53.22141,
+      "join_s": 130.01285,
+      "root_join_line": 1542,
+      "root_receipt_line": 1544,
+      "overlap_s": 47.294,
+      "peak_concurrent_items": 3,
+      "items": [
+        {
+          "item": "w1-i1",
+          "branch": "impl-signatures",
+          "scope": "root/plan-001-a6ca7d9c/impl-signatures/attempt-1",
+          "goal": "Implement signatures model/transform/render for overload_signatures per README; keep parser stable.",
+          "file": "trace.jsonl.gz",
+          "start_line": 558,
+          "end_line": 1533,
+          "start_s": 53.22141,
+          "end_s": 130.00845,
+          "requests": 18
+        },
+        {
+          "item": "w1-i2",
+          "branch": "impl-parameters",
+          "scope": "root/plan-001-a6ca7d9c/impl-parameters/attempt-1",
+          "goal": "Implement parameters model/transform/render for parameter_docs per README; keep parser stable.",
+          "file": "trace.jsonl.gz",
+          "start_line": 580,
+          "end_line": 1380,
+          "start_s": 53.24793,
+          "end_s": 101.73959,
+          "requests": 11
+        },
+        {
+          "item": "w1-i3",
+          "branch": "impl-inheritance",
+          "scope": "root/plan-001-a6ca7d9c/impl-inheritance/attempt-1",
+          "goal": "Implement inheritance model/transform/render for inherited_doc per README; keep parser stable.",
+          "file": "trace.jsonl.gz",
+          "start_line": 589,
+          "end_line": 1205,
+          "start_s": 53.2509,
+          "end_s": 89.19011,
+          "requests": 10
+        }
+      ]
+    },
+    {
+      "wave": 2,
+      "tool": "spawn_subtasks",
+      "start_s": 158.6968,
+      "join_s": 204.20144,
+      "root_join_line": 2467,
+      "root_receipt_line": 2469,
+      "overlap_s": 40.2874,
+      "peak_concurrent_items": 3,
+      "items": [
+        {
+          "item": "w2-i1",
+          "branch": "impl-document",
+          "scope": "root/plan-002-70a4065e/impl-document/attempt-1",
+          "goal": "Implement document model/transform/render for api_documentation per README; keep parser stable.",
+          "file": "trace.jsonl.gz",
+          "start_line": 1746,
+          "end_line": 2399,
+          "start_s": 158.6968,
+          "end_s": 200.3253,
+          "requests": 9
+        },
+        {
+          "item": "w2-i2",
+          "branch": "impl-run-all",
+          "scope": "root/plan-002-70a4065e/impl-run-all/attempt-1",
+          "goal": "Implement run_all.py orchestration from file contracts; recompute all outputs then integrate.",
+          "file": "trace.jsonl.gz",
+          "start_line": 1766,
+          "end_line": 2458,
+          "start_s": 158.77637,
+          "end_s": 204.19893,
+          "requests": 11
+        },
+        {
+          "item": "w2-i3",
+          "branch": "impl-final-report",
+          "scope": "root/plan-002-70a4065e/impl-final-report/attempt-1",
+          "goal": "Implement final_report.py reading core manifest and writing final_report.json.",
+          "file": "trace.jsonl.gz",
+          "start_line": 1780,
+          "end_line": 2249,
+          "start_s": 158.85565,
+          "end_s": 186.39944,
+          "requests": 7
+        }
+      ]
+    }
+  ],
+  "request_event_file": "trace.jsonl.gz"
+}

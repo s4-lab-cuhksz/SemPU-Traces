@@ -1,0 +1,266 @@
+{
+  "task": "MP05",
+  "runtime": "Codex CLI + SP",
+  "model": "DeepSeek V4 Pro",
+  "grading": {
+    "strict": true,
+    "public": true,
+    "api": 21,
+    "api_total": 21,
+    "passed": 32,
+    "total": 32
+  },
+  "root_file": "trace.jsonl.gz",
+  "root_complete_line": 258,
+  "root_elapsed_s": 674.205,
+  "excluded_wait_s": 0,
+  "overlap_s": 178.86,
+  "peak_concurrent_items": 2,
+  "waves": [
+    {
+      "wave": 1,
+      "tool": "choose_execution_mode_v2",
+      "start_s": 19.135,
+      "join_s": 125.931,
+      "root_join_line": 36,
+      "root_receipt_line": 36,
+      "overlap_s": 86.8748,
+      "peak_concurrent_items": 2,
+      "items": [
+        {
+          "item": "w1-i1",
+          "branch": "groups-component",
+          "scope": "01a2180f-32df-73f2-b5df-a15959969e2b",
+          "goal": "实现domains/groups的model.py、transform.py、render.py，读取contract.json生成群聊联系人候选。",
+          "file": "items/w1-i1.jsonl.gz",
+          "start_line": 26,
+          "end_line": 95,
+          "start_s": 19.135,
+          "end_s": 107.28,
+          "requests": 11
+        },
+        {
+          "item": "w1-i2",
+          "branch": "mail-component",
+          "scope": "01a2180f-333f-7183-bb1a-ed37c5dcd88c",
+          "goal": "实现domains/mail的model.py、transform.py、render.py，读取contract.json生成邮件联系人候选。",
+          "file": "items/w1-i2.jsonl.gz",
+          "start_line": 26,
+          "end_line": 91,
+          "start_s": 19.255,
+          "end_s": 98.887,
+          "requests": 8
+        },
+        {
+          "item": "w1-i3",
+          "branch": "calendar-component",
+          "scope": "01a2180f-33bd-7320-a6e9-a26a6bfda328",
+          "goal": "实现domains/calendar的model.py、transform.py、render.py，读取contract.json生成日历共同活动时长。",
+          "file": "items/w1-i3.jsonl.gz",
+          "start_line": 26,
+          "end_line": 101,
+          "start_s": 19.425,
+          "end_s": 105.868,
+          "requests": 10
+        },
+        {
+          "item": "w1-i4",
+          "branch": "ranking-component",
+          "scope": "01a2180f-346b-7bf0-aa79-6828e4066fdf",
+          "goal": "实现views/ranking的model.py、transform.py、render.py，读取contract.json产出最终排名。",
+          "file": "items/w1-i4.jsonl.gz",
+          "start_line": 26,
+          "end_line": 121,
+          "start_s": 19.595,
+          "end_s": 125.855,
+          "requests": 13
+        }
+      ],
+      "root_plan_line": 30
+    },
+    {
+      "wave": 2,
+      "tool": "choose_execution_mode_v2",
+      "start_s": 169.346,
+      "join_s": 245.624,
+      "root_join_line": 90,
+      "root_receipt_line": 90,
+      "overlap_s": 25.7949,
+      "peak_concurrent_items": 2,
+      "items": [
+        {
+          "item": "w2-i1",
+          "branch": "groups-component",
+          "scope": "01a21811-7d72-7900-91a3-59a939371108",
+          "goal": "校验并修正domains/groups实现，使transform契约result含ids。",
+          "file": "items/w2-i1.jsonl.gz",
+          "start_line": 53,
+          "end_line": 95,
+          "start_s": 169.346,
+          "end_s": 195.922,
+          "requests": 6
+        },
+        {
+          "item": "w2-i2",
+          "branch": "mail-component",
+          "scope": "01a21811-7e0f-7021-867c-92bceb616d92",
+          "goal": "校验并修正domains/mail实现，使transform契约result含ids。",
+          "file": "items/w2-i2.jsonl.gz",
+          "start_line": 53,
+          "end_line": 68,
+          "start_s": 169.504,
+          "end_s": 177.871,
+          "requests": 2
+        },
+        {
+          "item": "w2-i3",
+          "branch": "calendar-component",
+          "scope": "01a21811-7eaa-7212-a679-b7974b56ee6b",
+          "goal": "校验并修正domains/calendar实现，使transform契约result含minutes。",
+          "file": "items/w2-i3.jsonl.gz",
+          "start_line": 53,
+          "end_line": 98,
+          "start_s": 169.633,
+          "end_s": 245.542,
+          "requests": 6
+        },
+        {
+          "item": "w2-i4",
+          "branch": "ranking-component",
+          "scope": "01a21811-7f2a-7b81-a673-b5e751cde7f1",
+          "goal": "校验并修正views/ranking实现，使transform契约result含ranking/winner。",
+          "file": "items/w2-i4.jsonl.gz",
+          "start_line": 53,
+          "end_line": 85,
+          "start_s": 169.786,
+          "end_s": 192.165,
+          "requests": 5
+        }
+      ],
+      "root_plan_line": 84
+    },
+    {
+      "wave": 3,
+      "tool": "choose_execution_mode_v2",
+      "start_s": 269.669,
+      "join_s": 343.793,
+      "root_join_line": 135,
+      "root_receipt_line": 135,
+      "overlap_s": 26.8843,
+      "peak_concurrent_items": 2,
+      "items": [
+        {
+          "item": "w3-i1",
+          "branch": "groups-component",
+          "scope": "01a21813-04ef-7433-a384-c92682e1f31b",
+          "goal": "完成domains/groups组件契约，result含ids。",
+          "file": "items/w3-i1.jsonl.gz",
+          "start_line": 74,
+          "end_line": 121,
+          "start_s": 269.669,
+          "end_s": 298.365,
+          "requests": 7
+        },
+        {
+          "item": "w3-i2",
+          "branch": "mail-component",
+          "scope": "01a21813-05ee-7963-b439-8f83ef9b0dfe",
+          "goal": "完成domains/mail组件契约，result含ids。",
+          "file": "items/w3-i2.jsonl.gz",
+          "start_line": 74,
+          "end_line": 92,
+          "start_s": 269.851,
+          "end_s": 277.79,
+          "requests": 2
+        },
+        {
+          "item": "w3-i3",
+          "branch": "calendar-component",
+          "scope": "01a21813-06aa-73c0-8826-fe89fa330eb8",
+          "goal": "完成domains/calendar组件契约，result含minutes。",
+          "file": "items/w3-i3.jsonl.gz",
+          "start_line": 74,
+          "end_line": 96,
+          "start_s": 270.061,
+          "end_s": 283.817,
+          "requests": 3
+        },
+        {
+          "item": "w3-i4",
+          "branch": "ranking-component",
+          "scope": "01a21813-0780-7872-a863-e9792b37261c",
+          "goal": "完成views/ranking组件契约，result含ranking/winner。",
+          "file": "items/w3-i4.jsonl.gz",
+          "start_line": 74,
+          "end_line": 165,
+          "start_s": 270.255,
+          "end_s": 343.712,
+          "requests": 14
+        }
+      ],
+      "root_plan_line": 129
+    },
+    {
+      "wave": 4,
+      "tool": "choose_execution_mode_v2",
+      "start_s": 483.347,
+      "join_s": 636.227,
+      "root_join_line": 207,
+      "root_receipt_line": 207,
+      "overlap_s": 39.306,
+      "peak_concurrent_items": 2,
+      "items": [
+        {
+          "item": "w4-i1",
+          "branch": "groups-component",
+          "scope": "01a21816-47fe-7be0-95b2-7b941ef76125",
+          "goal": "完成domains/groups契约，result含ids。",
+          "file": "items/w4-i1.jsonl.gz",
+          "start_line": 107,
+          "end_line": 167,
+          "start_s": 483.347,
+          "end_s": 525.85,
+          "requests": 8
+        },
+        {
+          "item": "w4-i2",
+          "branch": "mail-component",
+          "scope": "01a21816-48a0-7360-8fd2-bf9886ad8a89",
+          "goal": "完成domains/mail契约，result含ids。",
+          "file": "items/w4-i2.jsonl.gz",
+          "start_line": 107,
+          "end_line": 227,
+          "start_s": 483.536,
+          "end_s": 636.084,
+          "requests": 18
+        },
+        {
+          "item": "w4-i3",
+          "branch": "calendar-component",
+          "scope": "01a21816-4961-70b3-b72f-7620c6414a13",
+          "goal": "完成domains/calendar契约，result含minutes。",
+          "file": "items/w4-i3.jsonl.gz",
+          "start_line": 107,
+          "end_line": 129,
+          "start_s": 483.718,
+          "end_s": 507.178,
+          "requests": 3
+        },
+        {
+          "item": "w4-i4",
+          "branch": "ranking-component",
+          "scope": "01a21816-4a17-7741-89e3-6fc6c0a47e04",
+          "goal": "完成views/ranking契约，result含ranking/winner。",
+          "file": "items/w4-i4.jsonl.gz",
+          "start_line": 107,
+          "end_line": 127,
+          "start_s": 483.897,
+          "end_s": 502.763,
+          "requests": 3
+        }
+      ],
+      "root_plan_line": 201
+    }
+  ],
+  "request_event_file": "gateway.jsonl.gz"
+}

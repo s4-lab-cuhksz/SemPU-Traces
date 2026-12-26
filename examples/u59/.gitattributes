@@ -1,0 +1,5 @@
+*.gz binary
+*.json -text
+*.csv -text
+*.svg -text
+SHA256SUMS text eol=lf

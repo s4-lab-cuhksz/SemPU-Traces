@@ -1,0 +1,106 @@
+{
+  "task": "MP05",
+  "runtime": "Native SemPU",
+  "model": "Qwen3.8-Max",
+  "grading": {
+    "strict": true,
+    "public": true,
+    "api": 21,
+    "api_total": 21,
+    "passed": 32,
+    "total": 32
+  },
+  "root_file": "trace.jsonl.gz",
+  "root_complete_line": 3616,
+  "root_elapsed_s": 622.33246,
+  "excluded_wait_s": 0,
+  "overlap_s": 109.413,
+  "peak_concurrent_items": 3,
+  "waves": [
+    {
+      "wave": 1,
+      "tool": "choose_execution_mode_v2",
+      "start_s": 20.14444,
+      "join_s": 126.73944,
+      "root_join_line": 1656,
+      "root_receipt_line": 1659,
+      "overlap_s": 81.3568,
+      "peak_concurrent_items": 3,
+      "items": [
+        {
+          "item": "w1-i1",
+          "branch": "v2-b115a003e415-0",
+          "scope": "root/plan-002-9a9fd73f/v2-b115a003e415-0/attempt-1",
+          "goal": "Implement domains/groups model/transform/render for group_candidates and pass local check.",
+          "file": "trace.jsonl.gz",
+          "start_line": 127,
+          "end_line": 1647,
+          "start_s": 20.14444,
+          "end_s": 126.73602,
+          "requests": 23
+        },
+        {
+          "item": "w1-i2",
+          "branch": "v2-b115a003e415-1",
+          "scope": "root/plan-002-9a9fd73f/v2-b115a003e415-1/attempt-1",
+          "goal": "Implement domains/mail model/transform/render for mail_candidates and pass local check.",
+          "file": "trace.jsonl.gz",
+          "start_line": 131,
+          "end_line": 1540,
+          "start_s": 20.14511,
+          "end_s": 101.55595,
+          "requests": 21
+        },
+        {
+          "item": "w1-i3",
+          "branch": "v2-b115a003e415-2",
+          "scope": "root/plan-002-9a9fd73f/v2-b115a003e415-2/attempt-1",
+          "goal": "Implement domains/calendar model/transform/render for shared_durations and pass local check.",
+          "file": "trace.jsonl.gz",
+          "start_line": 150,
+          "end_line": 1505,
+          "start_s": 20.15,
+          "end_s": 101.28824,
+          "requests": 19
+        }
+      ]
+    },
+    {
+      "wave": 2,
+      "tool": "choose_execution_mode_v2",
+      "start_s": 238.81552,
+      "join_s": 311.83137,
+      "root_join_line": 2793,
+      "root_receipt_line": 2796,
+      "overlap_s": 28.0565,
+      "peak_concurrent_items": 2,
+      "items": [
+        {
+          "item": "w2-i1",
+          "branch": "v2-82c70c2e9247-0",
+          "scope": "root/plan-003-66ff01f9/v2-82c70c2e9247-0/attempt-1",
+          "goal": "Implement views/ranking model/transform/render for contact_rank and pass local check.",
+          "file": "trace.jsonl.gz",
+          "start_line": 2443,
+          "end_line": 2784,
+          "start_s": 238.81552,
+          "end_s": 311.82809,
+          "requests": 7
+        },
+        {
+          "item": "w2-i2",
+          "branch": "v2-82c70c2e9247-1",
+          "scope": "root/plan-003-66ff01f9/v2-82c70c2e9247-1/attempt-1",
+          "goal": "Implement run_all.py to execute all components in dependency order and produce core_manifest.",
+          "file": "trace.jsonl.gz",
+          "start_line": 2456,
+          "end_line": 2678,
+          "start_s": 238.83926,
+          "end_s": 268.55125,
+          "requests": 6
+        }
+      ]
+    }
+  ],
+  "request_event_file": "trace.jsonl.gz"
+}
